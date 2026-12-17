@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "size": 42699776,
-  "sha256": "e32bd9828da324b416287efae4e92071b122f8a6aa09eee276bacca8ddbb1fa4",
-  "notes": "支持按客户端安装、自动检查更新、员工确认后升级和在线升级回退。新增版本查询、安装更新和进度查询工具。保留 SAP 原始 Excel 表头和现有业务工具。",
-  "url": "https://github.com/Fang5237/sap-mcp/releases/download/v2.1.0/SAP-MCP.exe",
-  "published": "2026-12-17T04:26:02+00:00"
+  "version": "2.1.1",
+  "size": 42887168,
+  "sha256": "9fde26b1d9f3d27455cb890d4820a63b7d8e42bd35bfede155818c5e62767762",
+  "notes": "新增自动更新提醒。当前请求与导出结束后，可查看详情、稍后提醒或立即升级当前客户端。选择稍后提醒或关闭窗口后，24 小时内不再提醒同一版本，重启后保留剩余时间。修复多进程提示冲突时可能错过提醒的问题。\n\n从 V2.1.0 升级请使用原有确认框，升级并重启客户端后，下次有新版时即可使用新提醒。\n\n项目源码 https://github.com/Fang5237/sap-mcp-source",
+  "url": "https://github.com/Fang5237/sap-mcp/releases/download/v2.1.1/SAP-MCP.exe",
+  "published": "2026-12-17T06:33:39+00:00"
 }
