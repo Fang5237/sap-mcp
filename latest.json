@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
   "size": 42699776,
-  "sha256": "faf43bcc6f5d64f8e805e15d9a2a0f7b80b10e7fc0bd72e490f38010c5e723e9",
+  "sha256": "e32bd9828da324b416287efae4e92071b122f8a6aa09eee276bacca8ddbb1fa4",
   "notes": "支持按客户端安装、自动检查更新、员工确认后升级和在线升级回退。新增版本查询、安装更新和进度查询工具。保留 SAP 原始 Excel 表头和现有业务工具。",
   "url": "https://github.com/Fang5237/sap-mcp/releases/download/v2.1.0/SAP-MCP.exe",
-  "published": "2026-12-17T04:15:13+00:00"
+  "published": "2026-12-17T04:26:02+00:00"
 }
