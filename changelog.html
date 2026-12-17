@@ -1,5 +1,7 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>更新记录</title><main style="margin:5vh auto;max-width:680px;font:17px/1.8 sans-serif;padding:20px"><a href="./">返回安装中心</a><h1>更新记录</h1><h2>V2.1.1</h2><p>新增自动更新提醒。当前请求与导出结束后，可查看详情、稍后提醒或立即升级当前客户端。选择稍后提醒或关闭窗口后，24 小时内不再提醒同一版本，重启后保留剩余时间。修复多进程提示冲突时可能错过提醒的问题。
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>更新记录</title><main style="margin:5vh auto;max-width:680px;font:17px/1.8 sans-serif;padding:20px"><a href="./">返回安装中心</a><h1>更新记录</h1><h2>V2.1.2</h2><p>修复 WorkBuddy 配置删除或重装后，旧安装记录导致安装误报冲突的问题。安装程序先检查本地状态，旧记录和程序核验通过且 WorkBuddy 注册缺失时，自动恢复当前客户端并安装新版，保留其他 MCP 和上一版程序用于回退。已修改的同名配置、损坏记录或程序会停止并返回具体原因。
 
-从 V2.1.0 升级请使用原有确认框，升级并重启客户端后，下次有新版时即可使用新提醒。
+完整管理中心下载增加有限重试和无进度超时。签名、文件大小和 SHA-256 校验继续严格执行，下载失败时提供安装阶段和错误代码。更新安装提示词和帮助说明，避免把空配置误判为从未安装。
+
+正常安装的旧版本继续使用原有升级确认流程。安装或恢复完成后，请保存工作并重启对应客户端，检查运行版本。
 
 项目源码 https://github.com/Fang5237/sap-mcp-source</p><a href="https://github.com/Fang5237/sap-mcp/releases">查看全部已发布版本</a></main></html>
